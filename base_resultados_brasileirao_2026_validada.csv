@@ -1,0 +1,381 @@
+﻿id_jogo,data,rodada,mandante,visitante,gols_mandante,gols_visitante,resultado,ref_cbf,placar_confirmado
+554740,2026-01-28T22:00:00Z,1,CA Mineiro,SE Palmeiras,2,2,Empate,6,True
+554744,2026-01-28T22:00:00Z,1,Coritiba FBC,RB Bragantino,0,1,Vitória do visitante,8,True
+554749,2026-01-28T22:00:00Z,1,EC Vitória,Clube do Remo,2,0,Vitória do mandante,9,True
+554746,2026-01-28T22:00:00Z,1,SC Internacional,CA Paranaense,0,1,Vitória do visitante,7,True
+554745,2026-01-28T22:30:00Z,1,Fluminense FC,Grêmio FBPA,2,1,Vitória do mandante,1,True
+554742,2026-01-28T23:00:00Z,1,Chapecoense AF,Santos FC,4,2,Vitória do mandante,10,True
+554743,2026-01-28T23:00:00Z,1,SC Corinthians Paulista,EC Bahia,1,2,Vitória do visitante,4,True
+554748,2026-01-29T00:30:00Z,1,São Paulo FC,CR Flamengo,2,1,Vitória do mandante,3,True
+554747,2026-01-29T23:00:00Z,1,Mirassol FC,CR Vasco da Gama,2,1,Vitória do mandante,5,True
+554741,2026-01-30T00:30:00Z,1,Botafogo FR,Cruzeiro EC,4,0,Vitória do mandante,2,True
+554754,2026-02-04T22:00:00Z,2,CR Flamengo,SC Internacional,1,1,Empate,11,True
+554752,2026-02-04T22:00:00Z,2,RB Bragantino,CA Mineiro,1,0,Vitória do mandante,15,True
+554757,2026-02-04T23:00:00Z,2,Clube do Remo,Mirassol FC,2,2,Empate,20,True
+554758,2026-02-04T23:00:00Z,2,Santos FC,São Paulo FC,1,1,Empate,13,True
+554755,2026-02-05T00:30:00Z,2,Grêmio FBPA,Botafogo FR,5,3,Vitória do mandante,17,True
+554756,2026-02-05T00:30:00Z,2,SE Palmeiras,EC Vitória,5,1,Vitória do mandante,14,True
+554751,2026-02-05T22:00:00Z,2,EC Bahia,Fluminense FC,1,1,Empate,19,True
+554759,2026-02-05T23:00:00Z,2,CR Vasco da Gama,Chapecoense AF,1,1,Empate,12,True
+554753,2026-02-06T00:30:00Z,2,Cruzeiro EC,Coritiba FBC,1,2,Vitória do visitante,16,True
+554750,2026-02-19T22:30:00Z,2,CA Paranaense,SC Corinthians Paulista,0,1,Vitória do visitante,18,True
+554769,2026-02-11T00:30:00Z,3,EC Vitória,CR Flamengo,1,2,Vitória do visitante,29,True
+554762,2026-02-11T22:00:00Z,3,Chapecoense AF,Coritiba FBC,3,3,Empate,30,True
+554766,2026-02-11T22:00:00Z,3,Mirassol FC,Cruzeiro EC,2,2,Empate,25,True
+554761,2026-02-11T23:00:00Z,3,CA Mineiro,Clube do Remo,3,3,Empate,26,True
+554768,2026-02-12T00:30:00Z,3,CR Vasco da Gama,EC Bahia,0,1,Vitória do visitante,22,True
+554767,2026-02-12T00:30:00Z,3,São Paulo FC,Grêmio FBPA,2,0,Vitória do mandante,23,True
+554760,2026-02-12T22:00:00Z,3,CA Paranaense,Santos FC,2,1,Vitória do mandante,28,True
+554764,2026-02-12T22:30:00Z,3,Fluminense FC,Botafogo FR,1,0,Vitória do mandante,21,True
+554763,2026-02-12T23:00:00Z,3,SC Corinthians Paulista,RB Bragantino,2,0,Vitória do mandante,24,True
+554765,2026-02-13T00:30:00Z,3,SC Internacional,SE Palmeiras,1,3,Vitória do visitante,27,True
+554778,2026-02-25T22:00:00Z,4,Clube do Remo,SC Internacional,1,1,Empate,40,True
+554772,2026-02-25T22:00:00Z,4,RB Bragantino,CA Paranaense,1,1,Empate,35,True
+554773,2026-02-25T22:30:00Z,4,Coritiba FBC,São Paulo FC,0,1,Vitória do visitante,38,True
+554774,2026-02-25T23:00:00Z,4,Cruzeiro EC,SC Corinthians Paulista,1,1,Empate,36,True
+554776,2026-02-26T00:30:00Z,4,Grêmio FBPA,CA Mineiro,2,1,Vitória do mandante,37,True
+554777,2026-02-26T00:30:00Z,4,SE Palmeiras,Fluminense FC,2,1,Vitória do mandante,34,True
+554779,2026-02-26T22:00:00Z,4,Santos FC,CR Vasco da Gama,2,1,Vitória do mandante,33,True
+554770,2026-07-17T22:30:00Z,4,EC Bahia,Chapecoense AF,2,0,Vitória do mandante,39,True
+554771,2026-07-23T22:30:00Z,4,Botafogo FR,EC Vitória,0,0,Empate,32,True
+554775,2026-09-02T22:30:00Z,4,CR Flamengo,Mirassol FC,2,0,Vitória do mandante,31,True
+554786,2026-03-11T00:30:00Z,5,Mirassol FC,Santos FC,2,2,Empate,45,True
+554781,2026-03-11T22:00:00Z,5,CA Mineiro,SC Internacional,1,0,Vitória do mandante,46,True
+554782,2026-03-11T23:00:00Z,5,EC Bahia,EC Vitória,1,1,Empate,49,True
+554784,2026-03-12T00:30:00Z,5,CR Flamengo,Cruzeiro EC,2,0,Vitória do mandante,41,True
+554783,2026-03-12T00:30:00Z,5,SC Corinthians Paulista,Coritiba FBC,0,2,Vitória do visitante,44,True
+554787,2026-03-12T22:00:00Z,5,Clube do Remo,Fluminense FC,0,2,Vitória do visitante,50,True
+554789,2026-03-12T22:30:00Z,5,CR Vasco da Gama,SE Palmeiras,2,1,Vitória do mandante,42,True
+554788,2026-03-12T23:00:00Z,5,São Paulo FC,Chapecoense AF,2,0,Vitória do mandante,43,True
+554785,2026-03-13T00:30:00Z,5,Grêmio FBPA,RB Bragantino,1,1,Empate,47,True
+554780,2026-03-29T22:30:00Z,5,CA Paranaense,Botafogo FR,4,1,Vitória do mandante,48,True
+554799,2026-03-14T21:30:00Z,6,EC Vitória,CA Mineiro,2,0,Vitória do mandante,59,True
+554790,2026-03-14T23:30:00Z,6,Botafogo FR,CR Flamengo,0,3,Vitória do visitante,52,True
+554795,2026-03-15T19:00:00Z,6,Fluminense FC,CA Paranaense,3,2,Vitória do mandante,51,True
+554796,2026-03-15T19:00:00Z,6,SC Internacional,EC Bahia,0,1,Vitória do visitante,57,True
+554798,2026-03-15T19:00:00Z,6,Santos FC,SC Corinthians Paulista,1,1,Empate,53,True
+554793,2026-03-15T21:30:00Z,6,Coritiba FBC,Clube do Remo,1,0,Vitória do mandante,58,True
+554797,2026-03-15T21:30:00Z,6,SE Palmeiras,Mirassol FC,1,0,Vitória do mandante,54,True
+554794,2026-03-15T23:30:00Z,6,Cruzeiro EC,CR Vasco da Gama,3,3,Empate,56,True
+554791,2026-03-15T23:30:00Z,6,RB Bragantino,São Paulo FC,1,2,Vitória do visitante,55,True
+554792,2026-03-16T23:00:00Z,6,Chapecoense AF,Grêmio FBPA,1,1,Empate,60,True
+554802,2026-03-18T22:00:00Z,7,EC Bahia,RB Bragantino,2,0,Vitória do mandante,69,True
+554807,2026-03-18T22:00:00Z,7,SE Palmeiras,Botafogo FR,2,1,Vitória do mandante,64,True
+554800,2026-03-18T22:30:00Z,7,CA Paranaense,Cruzeiro EC,2,1,Vitória do mandante,68,True
+554801,2026-03-18T23:00:00Z,7,CA Mineiro,São Paulo FC,1,0,Vitória do mandante,66,True
+554806,2026-03-18T23:00:00Z,7,Mirassol FC,Coritiba FBC,0,1,Vitória do visitante,65,True
+554809,2026-03-19T00:30:00Z,7,CR Vasco da Gama,Fluminense FC,3,2,Vitória do mandante,62,True
+554808,2026-03-19T00:30:00Z,7,Santos FC,SC Internacional,1,2,Vitória do visitante,63,True
+554805,2026-03-19T22:00:00Z,7,Grêmio FBPA,EC Vitória,2,0,Vitória do mandante,67,True
+554804,2026-03-19T23:00:00Z,7,CR Flamengo,Clube do Remo,3,0,Vitória do mandante,61,True
+554803,2026-03-20T00:30:00Z,7,Chapecoense AF,SC Corinthians Paulista,0,0,Empate,70,True
+554811,2026-03-21T19:00:00Z,8,RB Bragantino,Botafogo FR,1,2,Vitória do visitante,75,True
+554814,2026-03-21T21:30:00Z,8,Fluminense FC,CA Mineiro,1,0,Vitória do mandante,71,True
+554817,2026-03-22T00:00:00Z,8,São Paulo FC,SE Palmeiras,0,1,Vitória do visitante,73,True
+554810,2026-03-22T19:00:00Z,8,CA Paranaense,Coritiba FBC,2,0,Vitória do mandante,78,True
+554818,2026-03-22T19:00:00Z,8,CR Vasco da Gama,Grêmio FBPA,2,1,Vitória do mandante,72,True
+554816,2026-03-22T19:00:00Z,8,Clube do Remo,EC Bahia,4,1,Vitória do mandante,80,True
+554813,2026-03-22T19:00:00Z,8,Cruzeiro EC,Santos FC,0,0,Empate,76,True
+554819,2026-03-22T21:30:00Z,8,EC Vitória,Mirassol FC,1,0,Vitória do mandante,79,True
+554815,2026-03-22T21:30:00Z,8,SC Internacional,Chapecoense AF,2,0,Vitória do mandante,77,True
+554812,2026-03-22T23:30:00Z,8,SC Corinthians Paulista,CR Flamengo,1,1,Empate,74,True
+554821,2026-04-01T22:30:00Z,9,Botafogo FR,Mirassol FC,3,2,Vitória do mandante,82,True
+554827,2026-04-01T22:30:00Z,9,SC Internacional,São Paulo FC,1,1,Empate,87,True
+554825,2026-04-01T23:00:00Z,9,Cruzeiro EC,EC Vitória,3,0,Vitória do mandante,86,True
+554820,2026-04-01T23:00:00Z,9,EC Bahia,CA Paranaense,3,0,Vitória do mandante,89,True
+554824,2026-04-01T23:30:00Z,9,Coritiba FBC,CR Vasco da Gama,1,1,Empate,88,True
+554826,2026-04-02T00:30:00Z,9,Fluminense FC,SC Corinthians Paulista,3,1,Vitória do mandante,81,True
+554823,2026-04-02T22:00:00Z,9,Chapecoense AF,CA Mineiro,0,4,Vitória do visitante,90,True
+554829,2026-04-02T22:00:00Z,9,Santos FC,Clube do Remo,2,0,Vitória do mandante,83,True
+554822,2026-04-03T00:30:00Z,9,RB Bragantino,CR Flamengo,3,0,Vitória do mandante,85,True
+554828,2026-04-03T00:30:00Z,9,SE Palmeiras,Grêmio FBPA,2,1,Vitória do mandante,84,True
+554838,2026-04-04T21:30:00Z,10,São Paulo FC,Cruzeiro EC,4,1,Vitória do mandante,93,True
+554834,2026-04-04T23:30:00Z,10,Coritiba FBC,Fluminense FC,1,1,Empate,98,True
+554839,2026-04-05T00:00:00Z,10,CR Vasco da Gama,Botafogo FR,1,2,Vitória do visitante,92,True
+554832,2026-04-05T19:00:00Z,10,Chapecoense AF,EC Vitória,1,1,Empate,100,True
+554830,2026-04-05T20:30:00Z,10,CA Mineiro,CA Paranaense,2,1,Vitória do mandante,96,True
+554835,2026-04-05T20:30:00Z,10,CR Flamengo,Santos FC,3,1,Vitória do mandante,91,True
+554831,2026-04-05T22:30:00Z,10,EC Bahia,SE Palmeiras,1,2,Vitória do visitante,99,True
+554833,2026-04-05T22:30:00Z,10,SC Corinthians Paulista,SC Internacional,0,1,Vitória do visitante,94,True
+554837,2026-04-05T23:00:00Z,10,Mirassol FC,RB Bragantino,0,1,Vitória do visitante,95,True
+554836,2026-04-05T23:30:00Z,10,Grêmio FBPA,Clube do Remo,0,0,Empate,97,True
+554847,2026-04-11T19:30:00Z,11,Clube do Remo,CR Vasco da Gama,1,1,Empate,110,True
+554849,2026-04-11T19:30:00Z,11,EC Vitória,São Paulo FC,2,0,Vitória do mandante,109,True
+554846,2026-04-11T21:30:00Z,11,Mirassol FC,EC Bahia,1,2,Vitória do visitante,105,True
+554848,2026-04-11T23:00:00Z,11,Santos FC,CA Mineiro,1,0,Vitória do mandante,103,True
+554845,2026-04-11T23:30:00Z,11,SC Internacional,Grêmio FBPA,0,0,Empate,107,True
+554840,2026-04-12T14:00:00Z,11,CA Paranaense,Chapecoense AF,2,0,Vitória do mandante,108,True
+554841,2026-04-12T19:00:00Z,11,Botafogo FR,Coritiba FBC,2,2,Empate,102,True
+554844,2026-04-12T21:00:00Z,11,Fluminense FC,CR Flamengo,1,2,Vitória do visitante,101,True
+554843,2026-04-12T21:30:00Z,11,Cruzeiro EC,RB Bragantino,2,1,Vitória do mandante,106,True
+554842,2026-04-12T21:30:00Z,11,SC Corinthians Paulista,SE Palmeiras,0,0,Empate,104,True
+554858,2026-04-18T21:30:00Z,12,CR Vasco da Gama,São Paulo FC,2,1,Vitória do mandante,112,True
+554851,2026-04-18T21:30:00Z,12,Chapecoense AF,Botafogo FR,1,4,Vitória do visitante,120,True
+554859,2026-04-18T23:00:00Z,12,EC Vitória,SC Corinthians Paulista,0,0,Empate,119,True
+554853,2026-04-18T23:30:00Z,12,Cruzeiro EC,Grêmio FBPA,2,0,Vitória do mandante,116,True
+554855,2026-04-19T14:00:00Z,12,SC Internacional,Mirassol FC,1,2,Vitória do visitante,117,True
+554852,2026-04-19T19:00:00Z,12,Coritiba FBC,CA Mineiro,2,0,Vitória do mandante,118,True
+554857,2026-04-19T19:00:00Z,12,Santos FC,Fluminense FC,2,3,Vitória do visitante,113,True
+554850,2026-04-19T21:30:00Z,12,RB Bragantino,Clube do Remo,4,2,Vitória do mandante,115,True
+554856,2026-04-19T21:30:00Z,12,SE Palmeiras,CA Paranaense,1,0,Vitória do mandante,114,True
+554854,2026-04-19T22:30:00Z,12,CR Flamengo,EC Bahia,2,0,Vitória do mandante,111,True
+554863,2026-04-25T21:30:00Z,13,Botafogo FR,SC Internacional,2,2,Empate,122,True
+554868,2026-04-25T21:30:00Z,13,Clube do Remo,Cruzeiro EC,0,1,Vitória do visitante,130,True
+554862,2026-04-25T21:30:00Z,13,EC Bahia,Santos FC,2,2,Empate,129,True
+554869,2026-04-26T00:00:00Z,13,São Paulo FC,Mirassol FC,1,0,Vitória do mandante,123,True
+554867,2026-04-26T19:00:00Z,13,Grêmio FBPA,Coritiba FBC,1,0,Vitória do mandante,127,True
+554865,2026-04-26T19:00:00Z,13,SC Corinthians Paulista,CR Vasco da Gama,1,0,Vitória do mandante,124,True
+554860,2026-04-26T21:30:00Z,13,CA Paranaense,EC Vitória,3,1,Vitória do mandante,128,True
+554864,2026-04-26T21:30:00Z,13,RB Bragantino,SE Palmeiras,0,1,Vitória do visitante,125,True
+554861,2026-04-26T23:30:00Z,13,CA Mineiro,CR Flamengo,0,4,Vitória do visitante,126,True
+554866,2026-04-26T23:30:00Z,13,Fluminense FC,Chapecoense AF,2,1,Vitória do mandante,121,True
+554871,2026-05-02T19:00:00Z,14,Botafogo FR,Clube do Remo,1,2,Vitória do visitante,132,True
+554879,2026-05-02T21:30:00Z,14,EC Vitória,Coritiba FBC,4,1,Vitória do mandante,139,True
+554877,2026-05-02T21:30:00Z,14,SE Palmeiras,Santos FC,1,1,Empate,134,True
+554870,2026-05-02T23:30:00Z,14,CA Paranaense,Grêmio FBPA,0,0,Empate,138,True
+554873,2026-05-03T00:00:00Z,14,Cruzeiro EC,CA Mineiro,1,3,Vitória do visitante,136,True
+554874,2026-05-03T19:00:00Z,14,CR Flamengo,CR Vasco da Gama,2,2,Empate,131,True
+554878,2026-05-03T19:00:00Z,14,São Paulo FC,EC Bahia,2,2,Empate,133,True
+554872,2026-05-03T21:30:00Z,14,Chapecoense AF,RB Bragantino,1,2,Vitória do visitante,140,True
+554875,2026-05-03T21:30:00Z,14,SC Internacional,Fluminense FC,2,0,Vitória do mandante,137,True
+554876,2026-05-03T23:30:00Z,14,Mirassol FC,SC Corinthians Paulista,2,1,Vitória do mandante,135,True
+554883,2026-05-09T19:00:00Z,15,Coritiba FBC,SC Internacional,2,2,Empate,148,True
+554884,2026-05-09T21:00:00Z,15,Fluminense FC,EC Vitória,2,2,Empate,141,True
+554881,2026-05-10T00:00:00Z,15,EC Bahia,Cruzeiro EC,1,2,Vitória do visitante,149,True
+554880,2026-05-10T19:00:00Z,15,CA Mineiro,Botafogo FR,1,1,Empate,146,True
+554887,2026-05-10T20:40:00Z,15,Clube do Remo,SE Palmeiras,1,1,Empate,150,True
+554886,2026-05-10T21:30:00Z,15,Mirassol FC,Chapecoense AF,1,1,Empate,145,True
+554882,2026-05-10T21:30:00Z,15,SC Corinthians Paulista,São Paulo FC,3,2,Vitória do mandante,144,True
+554888,2026-05-10T21:30:00Z,15,Santos FC,RB Bragantino,2,0,Vitória do mandante,143,True
+554885,2026-05-10T22:30:00Z,15,Grêmio FBPA,CR Flamengo,0,1,Vitória do visitante,147,True
+554889,2026-05-10T23:30:00Z,15,CR Vasco da Gama,CA Paranaense,1,0,Vitória do mandante,142,True
+554891,2026-05-16T21:30:00Z,16,CA Mineiro,Mirassol FC,3,1,Vitória do mandante,156,True
+554897,2026-05-16T21:30:00Z,16,SC Internacional,CR Vasco da Gama,4,1,Vitória do mandante,157,True
+554896,2026-05-16T22:00:00Z,16,Fluminense FC,São Paulo FC,2,1,Vitória do mandante,151,True
+554898,2026-05-17T00:00:00Z,16,SE Palmeiras,Cruzeiro EC,1,1,Empate,154,True
+554899,2026-05-17T14:00:00Z,16,Santos FC,Coritiba FBC,0,3,Vitória do visitante,153,True
+554893,2026-05-17T19:00:00Z,16,Botafogo FR,SC Corinthians Paulista,3,1,Vitória do mandante,152,True
+554892,2026-05-17T19:00:00Z,16,EC Bahia,Grêmio FBPA,1,1,Empate,159,True
+554895,2026-05-17T21:30:00Z,16,Chapecoense AF,Clube do Remo,2,3,Vitória do visitante,160,True
+554894,2026-05-17T21:30:00Z,16,RB Bragantino,EC Vitória,2,0,Vitória do mandante,155,True
+554890,2026-05-17T22:30:00Z,16,CA Paranaense,CR Flamengo,1,1,Empate,158,True
+554909,2026-05-23T20:00:00Z,17,EC Vitória,SC Internacional,2,0,Vitória do mandante,169,True
+554907,2026-05-23T20:00:00Z,17,São Paulo FC,Botafogo FR,1,1,Empate,163,True
+554904,2026-05-23T22:00:00Z,17,Grêmio FBPA,Santos FC,3,2,Vitória do mandante,167,True
+554905,2026-05-23T22:00:00Z,17,Mirassol FC,Fluminense FC,1,0,Vitória do mandante,165,True
+554903,2026-05-24T00:00:00Z,17,CR Flamengo,SE Palmeiras,0,3,Vitória do visitante,161,True
+554906,2026-05-24T19:00:00Z,17,Clube do Remo,CA Paranaense,1,2,Vitória do visitante,170,True
+554902,2026-05-24T19:00:00Z,17,Cruzeiro EC,Chapecoense AF,2,1,Vitória do mandante,166,True
+554900,2026-05-24T21:30:00Z,17,SC Corinthians Paulista,CA Mineiro,1,0,Vitória do mandante,164,True
+554908,2026-05-24T23:30:00Z,17,CR Vasco da Gama,RB Bragantino,0,3,Vitória do visitante,162,True
+554901,2026-05-25T23:00:00Z,17,Coritiba FBC,EC Bahia,3,2,Vitória do mandante,168,True
+554910,2026-05-30T19:00:00Z,18,CA Paranaense,Mirassol FC,1,0,Vitória do mandante,178,True
+554914,2026-05-30T19:00:00Z,18,CR Flamengo,Coritiba FBC,3,0,Vitória do mandante,171,True
+554911,2026-05-30T20:30:00Z,18,EC Bahia,Botafogo FR,2,1,Vitória do mandante,179,True
+554915,2026-05-30T20:30:00Z,18,Grêmio FBPA,SC Corinthians Paulista,1,3,Vitória do visitante,177,True
+554918,2026-05-30T23:00:00Z,18,Santos FC,EC Vitória,3,1,Vitória do mandante,173,True
+554912,2026-05-31T14:00:00Z,18,RB Bragantino,SC Internacional,3,1,Vitória do mandante,175,True
+554919,2026-05-31T19:00:00Z,18,CR Vasco da Gama,CA Mineiro,0,1,Vitória do visitante,172,True
+554916,2026-05-31T19:00:00Z,18,SE Palmeiras,Chapecoense AF,1,0,Vitória do mandante,174,True
+554917,2026-05-31T23:30:00Z,18,Clube do Remo,São Paulo FC,1,0,Vitória do mandante,180,True
+554913,2026-05-31T23:30:00Z,18,Cruzeiro EC,Fluminense FC,1,1,Empate,176,True
+554921,2026-07-16T22:30:00Z,19,Botafogo FR,Santos FC,2,1,Vitória do mandante,182,True
+554929,2026-07-16T22:30:00Z,19,EC Vitória,CR Vasco da Gama,1,0,Vitória do mandante,189,True
+554925,2026-07-17T23:00:00Z,19,Fluminense FC,RB Bragantino,1,1,Empate,181,True
+554927,2026-07-17T23:00:00Z,19,Mirassol FC,Grêmio FBPA,2,1,Vitória do mandante,185,True
+554920,2026-07-21T22:30:00Z,19,CA Mineiro,EC Bahia,1,1,Empate,186,True
+554924,2026-07-22T22:30:00Z,19,Coritiba FBC,SE Palmeiras,1,3,Vitória do visitante,188,True
+554922,2026-07-23T00:30:00Z,19,Chapecoense AF,CR Flamengo,0,4,Vitória do visitante,190,True
+554926,2026-07-23T00:30:00Z,19,SC Internacional,Cruzeiro EC,1,2,Vitória do visitante,187,True
+554928,2026-07-23T00:30:00Z,19,São Paulo FC,CA Paranaense,1,2,Vitória do visitante,183,True
+554923,2026-07-23T22:30:00Z,19,SC Corinthians Paulista,Clube do Remo,3,0,Vitória do mandante,184,True
+554930,2026-07-25T21:30:00Z,20,CA Paranaense,SC Internacional,2,0,Vitória do mandante,198,True
+554938,2026-07-25T21:30:00Z,20,Santos FC,Chapecoense AF,2,2,Empate,193,True
+554939,2026-07-25T23:30:00Z,20,CR Vasco da Gama,Mirassol FC,1,1,Empate,192,True
+554933,2026-07-26T19:00:00Z,20,Cruzeiro EC,Botafogo FR,0,1,Vitória do visitante,196,True
+554931,2026-07-26T19:00:00Z,20,EC Bahia,SC Corinthians Paulista,1,1,Empate,199,True
+554934,2026-07-26T21:30:00Z,20,CR Flamengo,São Paulo FC,1,1,Empate,191,True
+554935,2026-07-26T21:30:00Z,20,Grêmio FBPA,Fluminense FC,1,1,Empate,197,True
+554932,2026-07-26T21:30:00Z,20,RB Bragantino,Coritiba FBC,0,0,Empate,195,True
+554937,2026-07-26T22:30:00Z,20,Clube do Remo,EC Vitória,2,0,Vitória do mandante,200,True
+554936,2026-07-26T22:30:00Z,20,SE Palmeiras,CA Mineiro,1,2,Vitória do visitante,194,True
+554947,2026-07-29T22:30:00Z,21,Mirassol FC,Clube do Remo,2,1,Vitória do mandante,205,True
+554946,2026-07-29T22:30:00Z,21,SC Internacional,CR Flamengo,1,1,Empate,207,True
+554949,2026-07-30T00:30:00Z,21,EC Vitória,SE Palmeiras,0,4,Vitória do visitante,209,True
+554945,2026-07-30T00:30:00Z,21,Fluminense FC,EC Bahia,0,0,Empate,201,True
+554943,2026-07-30T22:30:00Z,21,SC Corinthians Paulista,CA Paranaense,0,0,Empate,204,True
+554944,2026-07-31T00:30:00Z,21,Coritiba FBC,Cruzeiro EC,0,1,Vitória do visitante,208,True
+554941,2026-09-16T22:30:00Z,21,Botafogo FR,Grêmio FBPA,3,2,Vitória do mandante,202,True
+554948,2026-10-02T23:00:00Z,21,São Paulo FC,Santos FC,1,2,Vitória do visitante,203,True
+554940,2026-10-03T21:30:00Z,21,CA Mineiro,RB Bragantino,1,0,Vitória do mandante,206,True
+554942,2026-11-14T23:30:00Z,21,Chapecoense AF,CR Vasco da Gama,0,2,Vitória do visitante,210,True
+554956,2026-08-08T19:00:00Z,22,Grêmio FBPA,São Paulo FC,2,1,Vitória do mandante,217,True
+554958,2026-08-08T21:30:00Z,22,Clube do Remo,CA Mineiro,2,2,Empate,220,True
+554953,2026-08-08T23:30:00Z,22,Coritiba FBC,Chapecoense AF,2,1,Vitória do mandante,218,True
+554951,2026-08-09T00:00:00Z,22,Botafogo FR,Fluminense FC,1,1,Empate,212,True
+554954,2026-08-09T14:00:00Z,22,Cruzeiro EC,Mirassol FC,3,1,Vitória do mandante,216,True
+554950,2026-08-09T19:00:00Z,22,EC Bahia,CR Vasco da Gama,0,0,Empate,219,True
+554957,2026-08-09T19:00:00Z,22,SE Palmeiras,SC Internacional,0,0,Empate,214,True
+554952,2026-08-09T21:30:00Z,22,RB Bragantino,SC Corinthians Paulista,0,2,Vitória do visitante,215,True
+554959,2026-08-09T21:30:00Z,22,Santos FC,CA Paranaense,0,2,Vitória do visitante,213,True
+554955,2026-08-09T22:30:00Z,22,CR Flamengo,EC Vitória,2,0,Vitória do mandante,211,True
+554964,2026-08-15T19:30:00Z,23,Fluminense FC,SE Palmeiras,3,2,Vitória do mandante,221,True
+554960,2026-08-15T21:30:00Z,23,CA Paranaense,RB Bragantino,1,1,Empate,228,True
+554967,2026-08-16T00:00:00Z,23,São Paulo FC,Coritiba FBC,1,1,Empate,223,True
+554962,2026-08-16T14:00:00Z,23,Chapecoense AF,EC Bahia,3,3,Empate,230,True
+554961,2026-08-16T19:00:00Z,23,CA Mineiro,Grêmio FBPA,3,0,Vitória do mandante,226,True
+554968,2026-08-16T19:00:00Z,23,CR Vasco da Gama,Santos FC,0,3,Vitória do visitante,222,True
+554969,2026-08-16T21:30:00Z,23,EC Vitória,Botafogo FR,1,0,Vitória do mandante,229,True
+554966,2026-08-16T21:30:00Z,23,Mirassol FC,CR Flamengo,1,5,Vitória do visitante,225,True
+554963,2026-08-16T22:30:00Z,23,SC Corinthians Paulista,Cruzeiro EC,1,2,Vitória do visitante,224,True
+554965,2026-08-17T23:00:00Z,23,SC Internacional,Clube do Remo,1,1,Empate,227,True
+554975,2026-08-22T19:00:00Z,24,Fluminense FC,Clube do Remo,2,1,Vitória do mandante,231,True
+554976,2026-08-22T21:30:00Z,24,SC Internacional,CA Mineiro,0,0,Empate,237,True
+554974,2026-08-22T23:30:00Z,24,Cruzeiro EC,CR Flamengo,2,1,Vitória do mandante,236,True
+554979,2026-08-23T19:00:00Z,24,EC Vitória,EC Bahia,0,2,Vitória do visitante,239,True
+554971,2026-08-23T19:00:00Z,24,RB Bragantino,Grêmio FBPA,1,0,Vitória do mandante,235,True
+554977,2026-08-23T19:00:00Z,24,SE Palmeiras,CR Vasco da Gama,4,1,Vitória do mandante,234,True
+554972,2026-08-23T21:30:00Z,24,Chapecoense AF,São Paulo FC,1,0,Vitória do mandante,240,True
+554978,2026-08-23T21:30:00Z,24,Santos FC,Mirassol FC,1,1,Empate,233,True
+554973,2026-08-23T22:30:00Z,24,Coritiba FBC,SC Corinthians Paulista,2,1,Vitória do mandante,238,True
+554970,2026-08-24T23:00:00Z,24,Botafogo FR,CA Paranaense,2,3,Vitória do visitante,232,True
+554981,2026-08-29T21:30:00Z,25,CA Mineiro,EC Vitória,2,1,Vitória do mandante,246,True
+554988,2026-08-29T23:00:00Z,25,São Paulo FC,RB Bragantino,2,1,Vitória do mandante,243,True
+554989,2026-08-30T00:20:00Z,25,CR Vasco da Gama,Cruzeiro EC,3,1,Vitória do mandante,242,True
+554980,2026-08-30T14:00:00Z,25,CA Paranaense,Fluminense FC,3,3,Empate,248,True
+554984,2026-08-30T19:00:00Z,25,CR Flamengo,Botafogo FR,3,0,Vitória do mandante,241,True
+554983,2026-08-30T19:00:00Z,25,SC Corinthians Paulista,Santos FC,0,1,Vitória do visitante,244,True
+554985,2026-08-30T21:30:00Z,25,Grêmio FBPA,Chapecoense AF,3,1,Vitória do mandante,247,True
+554986,2026-08-30T21:30:00Z,25,Mirassol FC,SE Palmeiras,1,1,Empate,245,True
+554982,2026-08-30T22:30:00Z,25,EC Bahia,SC Internacional,3,2,Vitória do mandante,249,True
+554987,2026-08-31T23:00:00Z,25,Clube do Remo,Coritiba FBC,2,3,Vitória do visitante,250,True
+554991,2026-09-05T19:00:00Z,26,RB Bragantino,EC Bahia,2,3,Vitória do visitante,255,True
+554998,2026-09-05T21:30:00Z,26,São Paulo FC,CA Mineiro,2,0,Vitória do mandante,253,True
+554995,2026-09-06T00:00:00Z,26,Fluminense FC,CR Vasco da Gama,1,0,Vitória do mandante,251,True
+554993,2026-09-06T14:00:00Z,26,Coritiba FBC,Mirassol FC,1,2,Vitória do visitante,258,True
+554997,2026-09-06T19:00:00Z,26,Clube do Remo,CR Flamengo,0,1,Vitória do visitante,260,True
+554994,2026-09-06T19:00:00Z,26,Cruzeiro EC,CA Paranaense,3,1,Vitória do mandante,256,True
+554996,2026-09-06T19:00:00Z,26,SC Internacional,Santos FC,2,3,Vitória do visitante,257,True
+554990,2026-09-06T21:30:00Z,26,Botafogo FR,SE Palmeiras,0,0,Empate,252,True
+554992,2026-09-06T22:30:00Z,26,SC Corinthians Paulista,Chapecoense AF,1,2,Vitória do visitante,254,True
+554999,2026-09-07T23:00:00Z,26,EC Vitória,Grêmio FBPA,1,0,Vitória do mandante,259,True
+555004,2026-09-12T00:00:00Z,27,Coritiba FBC,CA Paranaense,3,3,Empate,268,True
+555000,2026-09-12T19:00:00Z,27,CA Mineiro,Fluminense FC,3,1,Vitória do mandante,266,True
+555006,2026-09-12T19:00:00Z,27,Grêmio FBPA,CR Vasco da Gama,1,2,Vitória do visitante,267,True
+555003,2026-09-12T20:00:00Z,27,Chapecoense AF,SC Internacional,1,2,Vitória do visitante,270,True
+555008,2026-09-12T21:30:00Z,27,SE Palmeiras,São Paulo FC,2,0,Vitória do mandante,264,True
+555002,2026-09-12T23:30:00Z,27,Botafogo FR,RB Bragantino,1,1,Empate,262,True
+555009,2026-09-13T00:00:00Z,27,Santos FC,Cruzeiro EC,2,1,Vitória do mandante,263,True
+555007,2026-09-13T19:00:00Z,27,Mirassol FC,EC Vitória,2,2,Empate,265,True
+555005,2026-09-13T20:30:00Z,27,CR Flamengo,SC Corinthians Paulista,2,1,Vitória do mandante,261,True
+555001,2026-09-14T23:00:00Z,27,EC Bahia,Clube do Remo,2,1,Vitória do mandante,269,True
+555011,2026-09-19T19:00:00Z,28,CA Mineiro,Chapecoense AF,1,1,Empate,276,True
+555015,2026-09-19T20:00:00Z,28,Mirassol FC,Botafogo FR,2,0,Vitória do mandante,275,True
+555016,2026-09-19T21:30:00Z,28,Clube do Remo,Santos FC,1,2,Vitória do visitante,280,True
+555018,2026-09-19T23:30:00Z,28,CR Vasco da Gama,Coritiba FBC,5,0,Vitória do mandante,272,True
+555017,2026-09-20T00:00:00Z,28,São Paulo FC,SC Internacional,1,0,Vitória do mandante,273,True
+555014,2026-09-20T14:00:00Z,28,Grêmio FBPA,SE Palmeiras,0,0,Empate,277,True
+555019,2026-09-20T19:00:00Z,28,EC Vitória,Cruzeiro EC,1,3,Vitória do visitante,279,True
+555012,2026-09-20T19:00:00Z,28,SC Corinthians Paulista,Fluminense FC,1,3,Vitória do visitante,274,True
+555013,2026-09-20T21:30:00Z,28,CR Flamengo,RB Bragantino,2,1,Vitória do mandante,271,True
+555010,2026-09-20T22:30:00Z,28,CA Paranaense,EC Bahia,2,1,Vitória do mandante,278,True
+555027,2026-10-07T22:30:00Z,29,Clube do Remo,Grêmio FBPA,1,1,Empate,290,True
+555022,2026-10-07T22:30:00Z,29,RB Bragantino,Mirassol FC,1,1,Empate,285,True
+555025,2026-10-07T22:30:00Z,29,SC Internacional,SC Corinthians Paulista,2,1,Vitória do mandante,287,True
+555029,2026-10-07T23:00:00Z,29,EC Vitória,Chapecoense AF,4,0,Vitória do mandante,289,True
+555021,2026-10-07T23:30:00Z,29,Botafogo FR,CR Vasco da Gama,1,2,Vitória do visitante,282,True
+555023,2026-10-08T00:30:00Z,29,Cruzeiro EC,São Paulo FC,2,0,Vitória do mandante,286,True
+555028,2026-10-08T22:30:00Z,29,Santos FC,CR Flamengo,2,2,Empate,283,True
+555020,2026-10-08T23:00:00Z,29,CA Paranaense,CA Mineiro,2,2,Empate,288,True
+555024,2026-10-09T00:30:00Z,29,Fluminense FC,Coritiba FBC,4,0,Vitória do mandante,281,True
+555026,2026-10-09T00:30:00Z,29,SE Palmeiras,EC Bahia,1,0,Vitória do mandante,284,True
+555039,2026-10-10T21:00:00Z,30,CR Vasco da Gama,Clube do Remo,0,0,Empate,292,True
+555038,2026-10-11T00:00:00Z,30,São Paulo FC,EC Vitória,2,1,Vitória do mandante,293,True
+555030,2026-10-11T19:00:00Z,30,CA Mineiro,Santos FC,2,1,Vitória do mandante,296,True
+555035,2026-10-11T20:30:00Z,30,CR Flamengo,Fluminense FC,1,0,Vitória do mandante,291,True
+555036,2026-10-11T20:30:00Z,30,Grêmio FBPA,SC Internacional,1,1,Empate,297,True
+555037,2026-10-11T20:30:00Z,30,SE Palmeiras,SC Corinthians Paulista,4,1,Vitória do mandante,294,True
+555031,2026-10-11T22:30:00Z,30,EC Bahia,Mirassol FC,1,0,Vitória do mandante,299,True
+555034,2026-10-12T19:00:00Z,30,Coritiba FBC,Botafogo FR,1,1,Empate,298,True
+555033,2026-10-12T22:30:00Z,30,Chapecoense AF,CA Paranaense,1,4,Vitória do visitante,300,True
+555032,2026-10-13T00:00:00Z,30,RB Bragantino,Cruzeiro EC,4,2,Vitória do mandante,295,True
+555047,2026-10-16T23:00:00Z,31,Mirassol FC,SC Internacional,2,0,Vitória do mandante,305,True
+555043,2026-10-17T21:00:00Z,31,Botafogo FR,Chapecoense AF,1,0,Vitória do mandante,302,True
+555041,2026-10-17T21:30:00Z,31,CA Mineiro,Coritiba FBC,1,0,Vitória do mandante,306,True
+555040,2026-10-17T22:30:00Z,31,CA Paranaense,SE Palmeiras,0,2,Vitória do visitante,308,True
+555049,2026-10-18T00:00:00Z,31,São Paulo FC,CR Vasco da Gama,1,0,Vitória do mandante,303,True
+555045,2026-10-18T19:00:00Z,31,Fluminense FC,Santos FC,1,2,Vitória do visitante,301,True
+555046,2026-10-18T19:00:00Z,31,Grêmio FBPA,Cruzeiro EC,2,4,Vitória do visitante,307,True
+555042,2026-10-18T21:30:00Z,31,EC Bahia,CR Flamengo,0,3,Vitória do visitante,309,True
+555048,2026-10-18T22:30:00Z,31,Clube do Remo,RB Bragantino,1,1,Empate,310,True
+555044,2026-10-19T23:00:00Z,31,SC Corinthians Paulista,EC Vitória,1,1,Empate,304,True
+555052,2026-10-23T23:00:00Z,32,Cruzeiro EC,Clube do Remo,1,0,Vitória do mandante,316,True
+555059,2026-10-24T19:30:00Z,32,EC Vitória,CA Paranaense,1,1,Empate,319,True
+555055,2026-10-24T19:30:00Z,32,Mirassol FC,São Paulo FC,1,1,Empate,315,True
+555054,2026-10-24T19:30:00Z,32,SC Internacional,Botafogo FR,3,0,Vitória do mandante,317,True
+555058,2026-10-24T21:30:00Z,32,CR Vasco da Gama,SC Corinthians Paulista,3,2,Vitória do mandante,312,True
+555056,2026-10-24T21:30:00Z,32,SE Palmeiras,RB Bragantino,2,0,Vitória do mandante,314,True
+555050,2026-10-24T22:30:00Z,32,Chapecoense AF,Fluminense FC,2,1,Vitória do mandante,320,True
+555057,2026-10-25T01:00:00Z,32,Santos FC,EC Bahia,1,1,Empate,313,True
+555051,2026-10-26T22:30:00Z,32,Coritiba FBC,Grêmio FBPA,0,1,Vitória do visitante,318,True
+555053,2026-10-26T23:00:00Z,32,CR Flamengo,CA Mineiro,3,2,Vitória do mandante,311,True
+555065,2026-10-28T22:30:00Z,33,Fluminense FC,SC Internacional,2,1,Vitória do mandante,321,True
+555062,2026-10-28T22:30:00Z,33,RB Bragantino,Chapecoense AF,3,0,Vitória do mandante,325,True
+555068,2026-10-28T22:30:00Z,33,Santos FC,SE Palmeiras,0,0,Empate,323,True
+555067,2026-10-29T00:30:00Z,33,Clube do Remo,Botafogo FR,2,1,Vitória do mandante,330,True
+555061,2026-10-29T00:30:00Z,33,EC Bahia,São Paulo FC,3,2,Vitória do mandante,329,True
+555060,2026-10-29T22:30:00Z,33,CA Mineiro,Cruzeiro EC,0,1,Vitória do visitante,326,True
+555069,2026-10-29T23:00:00Z,33,CR Vasco da Gama,CR Flamengo,1,4,Vitória do visitante,322,True
+555066,2026-10-30T00:30:00Z,33,Grêmio FBPA,CA Paranaense,2,0,Vitória do mandante,327,True
+555063,2026-10-30T23:00:00Z,33,SC Corinthians Paulista,Mirassol FC,2,0,Vitória do mandante,324,True
+555064,2026-10-31T19:00:00Z,33,Coritiba FBC,EC Vitória,2,0,Vitória do mandante,328,True
+555072,2026-11-02T23:00:00Z,34,RB Bragantino,Santos FC,2,1,Vitória do mandante,335,True
+555073,2026-11-03T22:30:00Z,34,Chapecoense AF,Mirassol FC,1,2,Vitória do visitante,340,True
+555076,2026-11-04T00:30:00Z,34,SC Internacional,Coritiba FBC,1,0,Vitória do mandante,337,True
+555070,2026-11-04T22:30:00Z,34,CA Paranaense,CR Vasco da Gama,1,3,Vitória do visitante,338,True
+555075,2026-11-04T22:30:00Z,34,CR Flamengo,Grêmio FBPA,3,1,Vitória do mandante,331,True
+555071,2026-11-05T00:30:00Z,34,Botafogo FR,CA Mineiro,1,0,Vitória do mandante,332,True
+555078,2026-11-05T00:30:00Z,34,São Paulo FC,SC Corinthians Paulista,0,0,Empate,333,True
+555077,2026-11-05T22:30:00Z,34,SE Palmeiras,Clube do Remo,6,1,Vitória do mandante,334,True
+555074,2026-11-06T00:30:00Z,34,Cruzeiro EC,EC Bahia,3,2,Vitória do mandante,336,True
+555079,2026-11-06T23:00:00Z,34,EC Vitória,Fluminense FC,0,3,Vitória do visitante,339,True
+555085,2026-11-14T21:30:00Z,35,Mirassol FC,CA Mineiro,0,0,Empate,345,True
+555081,2026-11-18T22:30:00Z,35,Coritiba FBC,Santos FC,0,1,Vitória do visitante,348,True
+555086,2026-11-18T23:00:00Z,35,Clube do Remo,Chapecoense AF,2,0,Vitória do mandante,350,True
+555083,2026-11-18T23:30:00Z,35,CR Flamengo,CA Paranaense,2,1,Vitória do mandante,341,True
+555082,2026-11-18T23:30:00Z,35,Cruzeiro EC,SE Palmeiras,2,1,Vitória do mandante,346,True
+555084,2026-11-19T00:30:00Z,35,Grêmio FBPA,EC Bahia,0,0,Empate,347,True
+555080,2026-11-19T00:30:00Z,35,SC Corinthians Paulista,Botafogo FR,4,0,Vitória do mandante,344,True
+555088,2026-11-19T22:30:00Z,35,CR Vasco da Gama,SC Internacional,2,1,Vitória do mandante,342,True
+555089,2026-11-19T22:30:00Z,35,EC Vitória,RB Bragantino,2,1,Vitória do mandante,349,True
+555087,2026-11-20T00:30:00Z,35,São Paulo FC,Fluminense FC,0,1,Vitória do visitante,343,True
+555098,2026-11-21T19:30:00Z,36,SE Palmeiras,CR Flamengo,1,1,Empate,354,True
+555092,2026-11-21T20:30:00Z,36,EC Bahia,Coritiba FBC,0,1,Vitória do visitante,359,True
+555095,2026-11-22T00:00:00Z,36,Chapecoense AF,Cruzeiro EC,1,2,Vitória do visitante,360,True
+555090,2026-11-22T19:00:00Z,36,CA Paranaense,Clube do Remo,4,2,Vitória do mandante,358,True
+555096,2026-11-22T21:30:00Z,36,Fluminense FC,Mirassol FC,1,0,Vitória do mandante,351,True
+555094,2026-11-22T22:30:00Z,36,RB Bragantino,CR Vasco da Gama,1,0,Vitória do mandante,355,True
+555097,2026-11-23T22:30:00Z,36,SC Internacional,EC Vitória,2,5,Vitória do visitante,357,True
+555093,2026-11-23T23:00:00Z,36,Botafogo FR,São Paulo FC,1,1,Empate,352,True
+555099,2026-11-24T00:00:00Z,36,Santos FC,Grêmio FBPA,0,2,Vitória do visitante,353,True
+555091,2026-11-25T23:00:00Z,36,CA Mineiro,SC Corinthians Paulista,1,1,Empate,356,True
+555102,2026-11-24T21:00:00Z,37,Chapecoense AF,SE Palmeiras,3,0,Vitória do mandante,370,True
+555108,2026-11-26T23:00:00Z,37,São Paulo FC,Clube do Remo,3,1,Vitória do mandante,363,True
+555105,2026-11-27T23:00:00Z,37,Fluminense FC,Cruzeiro EC,0,1,Vitória do visitante,361,True
+555101,2026-11-29T00:00:00Z,37,Botafogo FR,EC Bahia,1,2,Vitória do visitante,362,True
+555104,2026-11-29T19:00:00Z,37,Coritiba FBC,CR Flamengo,2,2,Empate,368,True
+555109,2026-11-29T19:00:00Z,37,EC Vitória,Santos FC,2,3,Vitória do visitante,369,True
+555107,2026-11-29T21:30:00Z,37,Mirassol FC,CA Paranaense,3,0,Vitória do mandante,365,True
+555103,2026-11-29T21:30:00Z,37,SC Corinthians Paulista,Grêmio FBPA,3,1,Vitória do mandante,364,True
+555106,2026-11-29T21:30:00Z,37,SC Internacional,RB Bragantino,1,0,Vitória do mandante,367,True
+555100,2026-11-29T22:30:00Z,37,CA Mineiro,CR Vasco da Gama,0,2,Vitória do visitante,366,True
+555110,2026-12-03T00:30:00Z,38,CA Paranaense,São Paulo FC,1,1,Empate,378,True
+555114,2026-12-03T00:30:00Z,38,CR Flamengo,Chapecoense AF,0,0,Empate,371,True
+555119,2026-12-03T00:30:00Z,38,CR Vasco da Gama,EC Vitória,3,0,Vitória do mandante,372,True
+555117,2026-12-03T00:30:00Z,38,Clube do Remo,SC Corinthians Paulista,0,3,Vitória do visitante,380,True
+555113,2026-12-03T00:30:00Z,38,Cruzeiro EC,SC Internacional,3,2,Vitória do mandante,376,True
+555111,2026-12-03T00:30:00Z,38,EC Bahia,CA Mineiro,2,1,Vitória do mandante,379,True
+555115,2026-12-03T00:30:00Z,38,Grêmio FBPA,Mirassol FC,1,0,Vitória do mandante,377,True
+555112,2026-12-03T00:30:00Z,38,RB Bragantino,Fluminense FC,2,1,Vitória do mandante,375,True
+555116,2026-12-03T00:30:00Z,38,SE Palmeiras,Coritiba FBC,1,1,Empate,374,True
+555118,2026-12-03T00:30:00Z,38,Santos FC,Botafogo FR,4,0,Vitória do mandante,373,True
